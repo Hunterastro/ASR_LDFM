@@ -1,0 +1,39 @@
+.venv/
+.conda/
+.tmp/
+__pycache__/
+*.pyc
+.env
+.hf-cache/
+.modelscope/
+uploads/
+
+# 忽略权重/模型文件夹（无论叫 weights/weight/model/cache 都忽略）
+weights/
+weight/
+model/
+cache/
+models/
+
+# 忽略模型文件后缀（覆盖所有格式）
+*.pth
+*.bin
+*.ckpt
+*.pt
+*.blob
+*.safetensors
+*.onnx
+*.pb
+*.h5
+
+# 忽略大文件（兜底）
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.iso
+
+# 可选：保留必要的配置/代码文件（避免误忽略）
+!weights/README.md  # 若 weights 下有说明文档，可保留
+!cache/config.json  # 若 cache 下有配置文件，可保留cache/
+.git-backup/
